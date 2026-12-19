@@ -20,16 +20,6 @@ My goal is to strengthen my Java fundamentals through consistent practice and ha
 
 ---
 
-## 📚 Daily Learning Progress
-
-| Day | Topics Covered | Status |
-|---|---|---|
-| Day 1 | Java Basics and Fundamentals | ✅ Completed |
-| Day 2 | Classes, Objects, Methods, Method Overloading, Type Casting, Switch Case, Patterns and Recursion | ✅ Completed |
-| Day 3 | Coming Soon | 🔄 Upcoming |
-
----
-
 
 
 ## 🎯 Learning Objectives
